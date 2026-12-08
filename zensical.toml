@@ -1,0 +1,73 @@
+# Configuration of the Zensical website
+# See https://zensical.org/docs/setup/basics/
+[project]
+site_name = "Create a plot using ggplot2"
+site_url = "https://richelbilderbeek.github.io/create_plot_using_ggplot2_course/"
+repo_url = "https://github.com/richelbilderbeek/create_plot_using_ggplot2_course"
+edit_uri = "blob/main/docs/"
+
+nav = [
+  { "Start" = "README.md" },
+  { "Learning outcomes" = "learning_outcomes.md" },
+  { "Prerequisites" = "prerequisites.md" },
+  { "Course dates" = "course_dates.md" },
+  { "Schedule" = "schedule.md" },
+  { "Sessions" = [
+      "introduction/README.md",
+      "install_rstudio/README.md",
+      "basic_workflow_overview/README.md",
+      "1_data_visualization/README.md",
+      "2_workflow_basics/README.md",
+      "3_data_transform/README.md",
+      "5_data_tidy/README.md",
+      "7_data_import/README.md",
+      "summary.md"
+  ]},
+  { "Misc" = [
+      { "Books" = "books/README.md" },
+      { "Evaluation" = "evaluation.md" },
+      { "Evaluations" = "evaluations/README.md" },
+      { "Frequently asked questions" = "faq.md" },
+      { "Lesson plans" = "lesson_plans/README.md" },
+      { "Meeting notes" = "meeting_notes/README.md" },
+      { "Reflections" = "reflections/README.md" }
+  ]},
+  { "Contact us" = "contact_us.md" }
+]
+
+[project.theme]
+language = "en"
+logo = "logo/r_written.svg"
+
+features = [
+  "toc.integrate",
+  "navigation.tabs",
+  "navigation.tabs.sticky",
+  "navigation.sections",
+  "navigation.path",
+  "navigation.footer",
+  "navigation.expand",
+  "search.suggest",
+  "content.code.annotate",
+  "content.code.copy",
+  "content.tabs.link",
+  "content.action.edit",
+  "content.action.view"
+]
+
+[project.theme.font]
+text = "Lato"
+code = "JetBrains Mono"
+
+[project.markdown_extensions.admonition]
+[project.markdown_extensions.tables]
+[project.markdown_extensions.pymdownx.details]
+[project.markdown_extensions.pymdownx.superfences]
+custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" }
+]
+[project.markdown_extensions.pymdownx.tabbed]
+alternate_style = true
+[project.markdown_extensions.attr_list]
+[project.markdown_extensions.toc]
+permalink = true
